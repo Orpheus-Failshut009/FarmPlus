@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>FarmPlus</AssemblyName>
+    <RootNamespace>FarmPlus</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <NoCompilerStandardLib>true</NoCompilerStandardLib>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Version>0.10.1</Version>
+    <AssemblyTitle>Farm Plus - Mad Island mod (BepInEx plugin)</AssemblyTitle>
+    <Product>Farm Plus</Product>
+    <Description>BepInEx plugin for the game Mad Island. Small farming and livestock improvements (seed harvest choice, pig farm meat, trap butchering by the Breeding job, Cow Barn and Shark Farm). No network access.</Description>
+    <Company>Orpheus_f009</Company>
+    <Authors>Orpheus_f009</Authors>
+    <Copyright>Copyright (c) 2026 Orpheus_f009 (MIT License)</Copyright>
+    <NeutralLanguage>ja-JP</NeutralLanguage>
+    <GameDir>/mnt/user-data/uploads/Mad Island</GameDir>
+    <M>$(GameDir)/Mad Island_Data/Managed</M>
+    <B>$(GameDir)/BepInEx/core</B>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(M)/mscorlib.dll" Private="false" />
+    <Reference Include="$(M)/netstandard.dll" Private="false" />
+    <Reference Include="$(M)/System.dll" Private="false" />
+    <Reference Include="$(M)/System.Core.dll" Private="false" />
+    <Reference Include="$(M)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.ImageConversionModule.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.TerrainModule.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.InputLegacyModule.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="$(M)/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="$(M)/Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(M)/spine-unity.dll" Private="false" />
+    <Reference Include="$(B)/BepInEx.dll" Private="false" />
+    <Reference Include="$(B)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>
