@@ -1,0 +1,24 @@
+Farm Plus（農業畜産プラス / Mad Island 用 MOD）v0.10.1 ― 導入方法
+作者: Orpheus_f009 / ライセンス: MIT（LICENSE.txt）
+
+■ 必要なもの
+- Mad Island（Steam版）
+- BepInEx 5.4 系（Mono版）が導入済みであること
+
+■ 導入
+この zip の中の「BepInEx」フォルダを、
+Mad Island のゲームフォルダ（Mad Island.exe がある場所）にそのままコピーしてください。
+（Steam でゲームを右クリック →「管理」→「ローカルファイルを閲覧」で開けます）
+
+コピー後の配置:
+  Mad Island\BepInEx\plugins\FarmPlus\ … MOD本体
+
+■ 使い方・設定
+BepInEx\plugins\FarmPlus\README.txt を見てください。
+
+■ アンインストール
+次を削除してください。
+※ 養殖所・花と光る実のプランター・魚取り・改／極は MOD で追加した物です。外す前に解体しておいてください（置いたまま外すと、それらは消えます）。
+  Mad Island\BepInEx\plugins\FarmPlus\                    … MOD本体
+  Mad Island\BepInEx\config\daihyo.madisland.farmplus.cfg … 設定
+  Mad Island\BepInEx\config\FarmPlus_fishtrap_bait.txt   … 魚取りの餌の記録
