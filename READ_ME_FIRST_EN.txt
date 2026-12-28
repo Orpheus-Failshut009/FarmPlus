@@ -1,4 +1,4 @@
-Farm Plus (Mad Island MOD) v0.10.1 - Installation
+Farm Plus (Mad Island MOD) v0.10.2 - Installation
 Author: Orpheus_f009 / License: MIT (LICENSE.txt)
 
 ■ Requirements

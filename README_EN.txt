@@ -1,4 +1,4 @@
-Farm Plus (Mad Island MOD) v0.10.1
+Farm Plus (Mad Island MOD) v0.10.2
 =====================================================
 
 Quality-of-life improvements and new facilities for farming and livestock.
@@ -92,8 +92,9 @@ The MOD follows the game's language setting (Japanese / English). Chinese uses E
 [8. Workplace extras]
   Beach lumber yards also give Coconut, and gathering on chaos ground also gives Chaos Vine
   (same odds as the game's desert cactus at lumber yards: about 15%).
-  * With the other MOD "Enhanced Island", its Better Workplaces feature stops lumber yards / mines from working
-    in the current game (a problem on that MOD's side). Set [BetterWorkplaces] Enabled = false in EnhancedIsland.cfg.
+  * With the other MOD "Enhanced Island" 1.0.1, its Better Workplaces feature stops lumber yards / mines from working
+    in the current game (a problem on that MOD's side). Update Enhanced Island to 1.3.0 or later,
+    or set [BetterWorkplaces] Enabled = false in EnhancedIsland.cfg.
 
   "Nearby Harvest Box" = a Harvest Box within distance 20 of the facility / trap, in the same house (or both outdoors).
 
@@ -149,6 +150,7 @@ Delete the following.
 
 
 ■ Changelog
+v0.10.2 Fixed an error on empty slots after companions harvest a flower / glowing fruit planter, which could leave the plants shown
 v0.10.1 Added the farm output multiplier (FarmOutputRate) setting
 v0.10.0 Added Fish Trap+ / Fish Trap EX. Changed the workbenches of the Spider / Chaos Cave / Mountain / Sandworm / Titanium farms
 v0.9.x  Added Red / Blue / Yellow Flower Planters and the Glowing Fruit Planter

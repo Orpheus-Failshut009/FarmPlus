@@ -134,8 +134,17 @@ namespace FarmPlus
             var inv = subWorkPlace.GetComponent<InventorySlot>();
             var bi = subWorkPlace.GetComponent<BreedInfo>();
             if (inv == null || bi == null || ByKey(inv.GetComponent<ItemInfo>()?.itemKey) == null) return;
-            try { for (int i = 0; i < inv.size; i++) Plugin.MN.gameMN.FarmCheck(inv, bi, i, breed: false); }
-            catch (Exception e) { Plugin.Log.LogWarning("planter: refresh failed: " + e.Message); }
+            for (int i = 0; i < inv.size; i++)
+            {
+                try
+                {
+                    // 空の枠はゲームの FarmCheck に渡さない（中身の名前が null だと Transform.Find(null) で止まる）。
+                    // 空の枠は植物を隠すだけでよい
+                    if (string.IsNullOrEmpty(Plugin.MN.inventory.GetCurrentItemSlot(inv, i)?.itemKey)) Plants.Show(inv, i);
+                    else Plugin.MN.gameMN.FarmCheck(inv, bi, i, breed: false);
+                }
+                catch (Exception e) { Plugin.Log.LogWarning($"planter: refresh slot {i} failed: " + e.Message); }
+            }
         }
 
         // ---- 置いたとき：キノコの原木と同じく、洞窟などのステージに置いたら「屋内」扱いにする ----

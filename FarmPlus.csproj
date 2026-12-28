@@ -13,7 +13,7 @@
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-    <Version>0.10.1</Version>
+    <Version>0.10.2</Version>
     <AssemblyTitle>Farm Plus - Mad Island mod (BepInEx plugin)</AssemblyTitle>
     <Product>Farm Plus</Product>
     <Description>BepInEx plugin for the game Mad Island. Small farming and livestock improvements (seed harvest choice, pig farm meat, trap butchering by the Breeding job, Cow Barn and Shark Farm). No network access.</Description>

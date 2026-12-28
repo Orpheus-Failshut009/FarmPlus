@@ -1,4 +1,4 @@
-Farm Plus（農業畜産プラス / Mad Island 用 MOD）v0.10.1
+Farm Plus（農業畜産プラス / Mad Island 用 MOD）v0.10.2
 =====================================================
 
 農業と畜産をちょっと便利にして、設備を増やす MOD です。
@@ -92,9 +92,9 @@ Farm Plus（農業畜産プラス / Mad Island 用 MOD）v0.10.1
 【8. 作業場のおまけ】
   ビーチの伐採場でヤシの実、混沌の地面の採取場で混沌のツルも出るようになります
   （ゲームの砂漠の伐採場のサボテンと同じ、約15%）。
-  ※ 別の MOD「Enhanced Island」の Better Workplaces を有効にしていると、今のゲームでは
-    伐採場・採掘場が動かなくなります（その MOD 側の問題）。EnhancedIsland.cfg で
-    [BetterWorkplaces] Enabled = false にしてください。
+  ※ 別の MOD「Enhanced Island」1.0.1 の Better Workplaces を有効にしていると、今のゲームでは
+    伐採場・採掘場が動かなくなります（その MOD 側の問題）。Enhanced Island を 1.3.0 以降に更新するか、
+    EnhancedIsland.cfg で [BetterWorkplaces] Enabled = false にしてください。
 
   「近くの収穫箱」= 設備・罠から距離20以内で、同じ家の中（または同じ屋外）にある収穫箱です。
 
@@ -150,6 +150,7 @@ Farm Plus（農業畜産プラス / Mad Island 用 MOD）v0.10.1
 
 
 ■ 更新履歴
+v0.10.2 仲間が花・光る実のプランターから採ったあと、空の枠でエラーが出て絵が更新されないことがあったのを修正
 v0.10.1 養殖所の生産量の倍率（FarmOutputRate）を設定に追加
 v0.10.0 魚取り・改／魚取り・極を追加。蜘蛛・混沌洞窟・山・サンドワーム・チタニウムの作る場所を変更
 v0.9.x  赤い花・青い花・黄色い花・光る実のプランターを追加

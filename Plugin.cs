@@ -17,7 +17,7 @@ namespace FarmPlus
     {
         public const string GUID = "daihyo.madisland.farmplus";
         public const string NAME = "Farm Plus";
-        public const string VERSION = "0.10.1";
+        public const string VERSION = "0.10.2";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<string> HarvestMode;
